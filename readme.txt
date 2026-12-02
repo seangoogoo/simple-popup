@@ -4,7 +4,7 @@ Tags: popup, modal, dialog, polylang, newsletter
 Requires at least: 6.6
 Tested up to: 6.6
 Requires PHP: 7.4
-Stable tag: 0.3.2
+Stable tag: 0.3.3
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -48,6 +48,9 @@ Not in this version: a published and active popup is shown on every page.
 Yes. Each one follows its own trigger, delay and frequency. On a page, never two popups are open at the same time, and the next one waits a configurable pause (Popups > Settings, default 30 seconds) after the previous one closes. Ties are broken by the "Order" attribute. The diffusion plan at the top of the list shows the resulting order.
 
 == Changelog ==
+
+= 0.3.3 =
+* Fixed: Author URI: https://www.jensen-siu.net (the previous domain was wrong).
 
 = 0.3.2 =
 * Fixed: "View details" kept showing an older version and changelog for up to 12 hours after a new release (cached release information). The release is now revalidated with GitHub on every update check and every "View details" (conditional request: no API quota used when nothing changed), under a new cache key, so the stale cache is ignored right after updating.
