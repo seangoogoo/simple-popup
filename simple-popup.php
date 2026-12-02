@@ -6,7 +6,7 @@
  * Requires PHP:      7.4
  * Version:           0.3.2
  * Author:            Jensen SIU
- * Author URI:        https://www.jensen.siu.net
+ * Author URI:        https://www.jensen-siu.net
  * License:           MIT
  * License URI:       https://opensource.org/licenses/MIT
  * Update URI:        https://github.com/seangoogoo/simple-popup

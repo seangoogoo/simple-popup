@@ -37,8 +37,8 @@ msgstr "Jensen SIU"
 
 #. Author URI of the plugin
 #: simple-popup.php
-msgid "https://www.jensen.siu.net"
-msgstr "https://www.jensen.siu.net"
+msgid "https://www.jensen-siu.net"
+msgstr "https://www.jensen-siu.net"
 
 #: includes/class-simple-popup-admin-list.php:44 build/editor.js:8
 #: src/editor/index.js:371
